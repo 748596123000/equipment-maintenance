@@ -60,8 +60,8 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/748596123000/equipment-maintenance-system.git
-cd equipment-maintenance-system
+git clone https://github.com/748596123000/equipment-maintenance.git
+cd equipment-maintenance
 ```
 
 ### 2. 安装后端依赖
